@@ -95,18 +95,17 @@ The workbook is built on three linked tables:
 
 ## 🖼 Dashboard Screenshots
 
-### Interactive Dashboard
-![Interactive Dashboard](/Users/nihaljyotinath/Desktop/coffee-sales-analysis-excel/screenshots/Screenshot 2026-12-02 at 14.59.44.png)
+### Dashboard Overview
+![Dashboard Overview](screenshots/Screenshot%202026-12-02%20at%2014.59.44.png)
 
 ### Sales Trend
-![Sales Trend](screenshots/02-sales-trend.png)
+![Sales Trend](screenshots/Screenshot%202026-12-02%20at%2015.01.33.png)
 
 ### Sales by Country
-![Country Sales](screenshots/03-country-sales.png)
+![Sales by Country](screenshots/Screenshot%202026-12-02%20at%2015.03.11.png)
 
 ### Top 5 Customers
-![Top 5 Customers](screenshots/04-top-5-customers.png)
-
+![Top 5 Customers](screenshots/Screenshot%202026-12-02%20at%2015.06.07.png)
 
 ## 📁 Repository Structure
 
